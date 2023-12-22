@@ -25,4 +25,10 @@ Being a group admin is easy, just join a group while there's no members in it, s
 The member that joined next to the Admin / the oldest standing member will become the new admin. But the admin can decide whether who should be selected unless.
 
 # Profile Icons
-To minimise load an protect user privacy, chattingly has a 
+To minimize load an protect user privacy, chattingly has an inbuilt system to select a symbol as your user Profile icon. The icons may change in time.
+
+# User Description
+Add your description, or an about me to say something about you before someone starts to DM you.
+
+# User's Members Lists (usersML)
+A menu, accessible from the navigation on chat, having an interactive list of members currently connectable in the current group.
